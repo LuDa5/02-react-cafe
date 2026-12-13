@@ -1,4 +1,4 @@
-import styles from "@/components/VoteStats/VoteStats.module.css";
+import styles from "./VoteStats.module.css";
 import type { Votes } from "@/types/votes";
 
 export type VoteStatsProps = {

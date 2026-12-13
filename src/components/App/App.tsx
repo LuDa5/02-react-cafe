@@ -1,4 +1,4 @@
-import styles from "@/components/App/App.module.css";
+import styles from "./App.module.css";
 import { CafeInfo } from "@/components/CafeInfo/CafeInfo";
 import type { Votes, VoteType } from "@/types/votes";
 import { useState } from "react";
@@ -47,7 +47,7 @@ export function App() {
       ) : (
         <Notification />
       )}
-{/* 
+      {/* 
       <button type="button" onClick={() => addVote("good")}>
         Good:{votes.good}
       </button>
