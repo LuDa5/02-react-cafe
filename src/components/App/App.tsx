@@ -38,14 +38,28 @@ export function App() {
         onReset={resetVotes}
         canReset={totalVotes > 0}
       />
-{totalVotes > 0 ? (
-      <VoteStats
-        votes={votes}
-        totalVotes={totalVotes}
-        positiveRate={positiveRate}
-      />) : (
+      {totalVotes > 0 ? (
+        <VoteStats
+          votes={votes}
+          totalVotes={totalVotes}
+          positiveRate={positiveRate}
+        />
+      ) : (
         <Notification />
       )}
+{/* 
+      <button type="button" onClick={() => addVote("good")}>
+        Good:{votes.good}
+      </button>
+      <button type="button" onClick={() => addVote("neutral")}>
+        Neutral:{votes.neutral}
+      </button>
+      <button type="button" onClick={() => addVote("bad")}>
+        Bad:{votes.bad}
+      </button>
+      <button type="button" onClick={resetVotes} disabled={totalVotes === 0}>
+        Reset Votes
+      </button> */}
     </div>
   );
 }

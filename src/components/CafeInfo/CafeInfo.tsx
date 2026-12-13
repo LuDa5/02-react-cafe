@@ -10,16 +10,3 @@ export function CafeInfo() {
     </div>
   );
 }
-
-//  <button type="button" onClick={() => addVote("good")}>
-//         Good:{votes.good}
-//       </button>
-//       <button type="button" onClick={() => addVote("neutral")}>
-//         Neutral:{votes.neutral}
-//       </button>
-//       <button type="button" onClick={() => addVote("bad")}>
-//         Bad:{votes.bad}
-//       </button>
-//       <button type="button" onClick={resetVotes} disabled={totalVotes === 0}>
-//         Reset Votes
-//       </button>
